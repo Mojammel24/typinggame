@@ -1,0 +1,68 @@
+{
+    "javascript": [
+      "function add(a, b) { return a + b; }",
+      "const nums = [1, 2, 3].map(n => n * 2);",
+      "for (let i = 0; i < 5; i++) { console.log(i); }",
+      "const user = { name: 'Alex', age: 20 };",
+      "if (score >= 90) { grade = 'A'; } else { grade = 'B'; }",
+      "fetch(url).then(res => res.json()).then(data => console.log(data));",
+      "const isEven = n => n % 2 === 0;",
+      "document.querySelector('#btn').addEventListener('click', handleClick);"
+    ],
+  
+    "python": [
+      "def add(a, b): return a + b",
+      "numbers = [x * 2 for x in range(5)]",
+      "for i in range(1, 6): print(i)",
+      "if age >= 18: print('Adult')",
+      "user = {'name': 'Alex', 'age': 20}",
+      "def is_even(n): return n % 2 == 0",
+      "with open('file.txt', 'r') as f: data = f.read()",
+      "result = list(map(lambda x: x + 1, nums))"
+    ],
+  
+    "cpp": [
+      "int add(int a, int b) { return a + b; }",
+      "for(int i = 0; i < 5; i++) { cout << i << endl; }",
+      "vector<int> nums = {1, 2, 3};",
+      "if(score >= 90) grade = 'A';",
+      "int arr[3] = {1, 2, 3};",
+      "string name = \"Alex\";",
+      "bool isEven(int n) { return n % 2 == 0; }",
+      "cin >> value;"
+    ],
+  
+    "java": [
+      "int add(int a, int b) { return a + b; }",
+      "for(int i = 0; i < 5; i++) { System.out.println(i); }",
+      "if(age >= 18) { System.out.println(\"Adult\"); }",
+      "String name = \"Alex\";",
+      "ArrayList<Integer> nums = new ArrayList<>();",
+      "public static void main(String[] args) { }",
+      "boolean isEven(int n) { return n % 2 == 0; }",
+      "Scanner sc = new Scanner(System.in);"
+    ],
+  
+    "html": [
+      "<div class=\"container\">Hello World</div>",
+      "<button onclick=\"handleClick()\">Click Me</button>",
+      "<input type=\"text\" placeholder=\"Enter name\">",
+      "<ul><li>Item 1</li><li>Item 2</li></ul>",
+      "<img src=\"image.png\" alt=\"image\">",
+      "<a href=\"https://example.com\">Visit</a>",
+      "<form><input type=\"email\"></form>",
+      "<header><h1>Title</h1></header>"
+    ],
+  
+    "css": [
+      ".container { display: flex; justify-content: center; }",
+      "body { background-color: #111; color: white; }",
+      "button:hover { background: blue; }",
+      ".card { padding: 1rem; border-radius: 8px; }",
+      "@media (max-width: 768px) { body { font-size: 14px; } }",
+      ".grid { display: grid; grid-template-columns: 1fr 1fr; }",
+      "img { max-width: 100%; height: auto; }",
+      ".hidden { display: none; }"
+    ]
+  }
+  
